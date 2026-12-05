@@ -23,7 +23,7 @@ jobs:
           targetPlatform: Android
           unityVersion: 2022.3.0f1
 
-      - uses: actions/upload-artifact@v3
+      - uses: actions/upload-artifact@v4
         with:
           name: GTA-Clone-APK
           path: build/Android
